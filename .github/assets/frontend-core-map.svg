@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="460" viewBox="0 0 1440 460" role="img" aria-labelledby="title desc">
+  <title id="title">Карта Frontend Core</title>
+  <desc id="desc">Восемь разделов учебных материалов: языки, интерфейсы, устройство приложений и инженерная работа.</desc>
+  <rect width="1440" height="460" rx="20" fill="#121725"/>
+  <g font-family="Segoe UI,Arial,sans-serif">
+    <text x="46" y="56" font-size="25" font-weight="600" fill="#ecf0fc">Восемь направлений. Общая основа.</text>
+    <text x="46" y="89" font-size="17" fill="#9caac7">Выбирайте тему под свою задачу — порядок изучения свободный.</text>
+    <g transform="translate(44 122)">
+      <rect width="322" height="136" rx="12" fill="#20283c" stroke="#38435e"/>
+      <rect x="18" y="20" width="37" height="37" rx="8" fill="#ead278"/><text x="36" y="46" text-anchor="middle" font-size="19" font-weight="700" fill="#2c2a22">JS</text>
+      <text x="70" y="45" fill="#eef1fb" font-size="22" font-weight="600">JavaScript</text>
+      <text x="20" y="86" fill="#aebbd5" font-size="16">Язык, асинхронность, объекты,</text><text x="20" y="111" fill="#aebbd5" font-size="16">браузер и внутреннее устройство</text>
+    </g>
+    <g transform="translate(388 122)">
+      <rect width="322" height="136" rx="12" fill="#20283c" stroke="#38435e"/>
+      <rect x="18" y="20" width="37" height="37" rx="8" fill="#88b7eb"/><text x="36" y="46" text-anchor="middle" font-size="19" font-weight="700" fill="#193a60">TS</text>
+      <text x="70" y="45" fill="#eef1fb" font-size="22" font-weight="600">TypeScript</text>
+      <text x="20" y="86" fill="#aebbd5" font-size="16">Типы, интерфейсы, объединения</text><text x="20" y="111" fill="#aebbd5" font-size="16">и дженерики</text>
+    </g>
+    <g transform="translate(732 122)">
+      <rect width="322" height="136" rx="12" fill="#20283c" stroke="#38435e"/>
+      <rect x="18" y="20" width="37" height="37" rx="8" fill="#d99b8e"/><text x="36" y="45" text-anchor="middle" font-size="18" font-weight="700" fill="#4c2525">&lt;/&gt;</text>
+      <text x="70" y="45" fill="#eef1fb" font-size="22" font-weight="600">HTML / CSS</text>
+      <text x="20" y="86" fill="#aebbd5" font-size="16">Разметка, стили, адаптивность,</text><text x="20" y="111" fill="#aebbd5" font-size="16">Flexbox, Grid и анимации</text>
+    </g>
+    <g transform="translate(1076 122)">
+      <rect width="320" height="136" rx="12" fill="#20283c" stroke="#38435e"/>
+      <rect x="18" y="20" width="37" height="37" rx="8" fill="#8bceae"/><path d="M26 30L36 47L46 30M31 30L36 38L41 30" fill="none" stroke="#214839" stroke-width="3"/>
+      <text x="70" y="45" fill="#eef1fb" font-size="22" font-weight="600">Vue</text>
+      <text x="20" y="86" fill="#aebbd5" font-size="16">Компоненты, Composition API,</text><text x="20" y="111" fill="#aebbd5" font-size="16">состояние и маршрутизация</text>
+    </g>
+    <g transform="translate(44 280)">
+      <rect width="322" height="136" rx="12" fill="#1b2436" stroke="#38435e"/>
+      <text x="20" y="41" fill="#c7bcf2" font-size="21" font-weight="600">Системный дизайн</text>
+      <text x="20" y="80" fill="#aebbd5" font-size="16">Протоколы, модели, паттерны,</text><text x="20" y="106" fill="#aebbd5" font-size="16">принципы и рендеринг</text>
+    </g>
+    <g transform="translate(388 280)">
+      <rect width="322" height="136" rx="12" fill="#1b2436" stroke="#38435e"/>
+      <text x="20" y="37" fill="#a8c9ed" font-size="20" font-weight="600">Инфраструктура</text><text x="20" y="63" fill="#a8c9ed" font-size="20" font-weight="600">и безопасность</text>
+      <text x="20" y="95" fill="#aebbd5" font-size="16">GitLab, сборка, конфигурация,</text><text x="20" y="119" fill="#aebbd5" font-size="16">аутентификация и защита</text>
+    </g>
+    <g transform="translate(732 280)">
+      <rect width="322" height="136" rx="12" fill="#1b2436" stroke="#38435e"/>
+      <text x="20" y="37" fill="#b6d8bf" font-size="20" font-weight="600">Анализ</text><text x="20" y="63" fill="#b6d8bf" font-size="20" font-weight="600">и проектирование</text>
+      <text x="20" y="95" fill="#aebbd5" font-size="16">Задачи, декомпозиция</text><text x="20" y="119" fill="#aebbd5" font-size="16">и проектирование решений</text>
+    </g>
+    <g transform="translate(1076 280)">
+      <rect width="320" height="136" rx="12" fill="#1b2436" stroke="#38435e"/>
+      <text x="20" y="37" fill="#dfc6a6" font-size="20" font-weight="600">Организация</text><text x="20" y="63" fill="#dfc6a6" font-size="20" font-weight="600">и управление</text>
+      <text x="20" y="95" fill="#aebbd5" font-size="16">Рабочие процессы, команда</text><text x="20" y="119" fill="#aebbd5" font-size="16">и подготовка к интервью</text>
+    </g>
+  </g>
+</svg>

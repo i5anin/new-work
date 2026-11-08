@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="520" viewBox="0 0 1440 520" role="img" aria-labelledby="title desc">
+  <title id="title">Frontend Core</title>
+  <desc id="desc">Русскоязычные материалы по устройству веб-приложений: от языков и браузера до архитектуры.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#151b32"/><stop offset="1" stop-color="#10131e"/></linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#8b9dff"/><stop offset="1" stop-color="#5dd7ba"/></linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#b1bbef" stroke-opacity=".045"/></pattern>
+  </defs>
+  <rect width="1440" height="520" rx="24" fill="url(#background)"/>
+  <rect width="1440" height="520" rx="24" fill="url(#grid)"/>
+  <path d="M60 0H1380" stroke="url(#line)" stroke-width="4"/>
+  <g font-family="Segoe UI,Arial,sans-serif">
+    <rect x="72" y="74" width="52" height="52" rx="14" fill="#8496fb"/>
+    <path d="M92 91L83 100L92 109M104 91L113 100L104 109" fill="none" stroke="#151b32" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="142" y="107" fill="#b8c1db" font-size="20">База знаний разработчика</text>
+    <text x="68" y="230" fill="#f1f3fc" font-size="78" font-weight="700" letter-spacing="-3">Frontend Core</text>
+    <text x="73" y="285" fill="#c2cbe2" font-size="26">От основ языка до устройства приложения.</text>
+    <text x="73" y="327" fill="#8e9ab8" font-size="22">Объяснения, примеры кода и практика.</text>
+    <rect x="73" y="390" width="144" height="38" rx="19" fill="#242d48" stroke="#3c4868"/>
+    <text x="145" y="415" fill="#d7ddf4" font-size="16" text-anchor="middle">На русском</text>
+    <rect x="232" y="390" width="140" height="38" rx="19" fill="#242d48" stroke="#3c4868"/>
+    <text x="302" y="415" fill="#d7ddf4" font-size="16" text-anchor="middle">VitePress</text>
+    <rect x="387" y="390" width="166" height="38" rx="19" fill="#242d48" stroke="#3c4868"/>
+    <text x="470" y="415" fill="#d7ddf4" font-size="16" text-anchor="middle">Markdown</text>
+    <g transform="translate(860 74)">
+      <rect width="504" height="360" rx="16" fill="#1a2033" stroke="#3b4563"/>
+      <path d="M0 47H504" stroke="#3b4563"/>
+      <circle cx="23" cy="24" r="5" fill="#e68991"/><circle cx="42" cy="24" r="5" fill="#e6c17e"/><circle cx="61" cy="24" r="5" fill="#7fc7aa"/>
+      <text x="92" y="30" font-size="14" fill="#a7b4d2">Как всё связано</text>
+      <g font-family="Consolas,monospace" font-size="18">
+        <text x="30" y="94" fill="#8f9dbe">01</text><text x="74" y="94" fill="#b7a1ef">const</text><text x="133" y="94" fill="#e3e9fa"> frontend = {</text>
+        <text x="30" y="132" fill="#8f9dbe">02</text><text x="94" y="132" fill="#a6bdf3">language:</text><text x="207" y="132" fill="#9dd5bb"> 'JavaScript',</text>
+        <text x="30" y="170" fill="#8f9dbe">03</text><text x="94" y="170" fill="#a6bdf3">types:</text><text x="175" y="170" fill="#9dd5bb"> 'TypeScript',</text>
+        <text x="30" y="208" fill="#8f9dbe">04</text><text x="94" y="208" fill="#a6bdf3">interface:</text><text x="218" y="208" fill="#9dd5bb"> 'Vue + CSS',</text>
+        <text x="30" y="246" fill="#8f9dbe">05</text><text x="94" y="246" fill="#a6bdf3">foundation:</text><text x="230" y="246" fill="#9dd5bb"> 'понимание'</text>
+        <text x="30" y="284" fill="#8f9dbe">06</text><text x="74" y="284" fill="#e3e9fa">}</text>
+      </g>
+      <path d="M30 310H474" stroke="#35405d"/>
+      <circle cx="38" cy="336" r="4" fill="#77c9ab"/>
+      <text x="53" y="342" fill="#a8b5cf" font-size="14">Читать. Проверять. Применять.</text>
+    </g>
+  </g>
+</svg>
