@@ -1,3 +1,6 @@
+
+**ЦКП:** Русскоязычная база объяснений и примеров frontend-разработки для обучения и ежедневной справки.
+
 <p align="center">
   <img src=".github/assets/frontend-core-cover.svg" alt="Frontend Core — основы, практика и устройство веб-приложений" width="100%" />
 </p>
