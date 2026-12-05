@@ -47,8 +47,8 @@
 Нужны **Node.js 20.19+** и npm. Требование среды указано в [package.json](package.json).
 
 ```bash
-git clone https://github.com/i5anin/core.frontend.git
-cd core.frontend
+git clone https://github.com/i5anin/new-work.git
+cd new-work
 npm install
 npm run docs:dev
 ```
