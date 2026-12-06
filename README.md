@@ -52,7 +52,7 @@
 ```bash
 git clone https://github.com/i5anin/new-work.git
 cd new-work
-npm install
+npm ci
 npm run docs:dev
 ```
 
@@ -99,3 +99,10 @@ docs/
 ---
 
 [Открыть JavaScript](docs/javascript/index.md) · [Открыть Vue](docs/vue/index.md) · [Автор](https://github.com/i5anin)
+
+## Dependency maintenance
+
+The npm lockfile is tracked so installations and security audits use the same
+dependency graph. VitePress 1.x uses patched Vite 6.4.6 through an override until
+its parent dependency is updated. Validate with `npm ci`, `npm audit` and
+`npm run docs:build` before changing this override.
