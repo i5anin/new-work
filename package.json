@@ -14,5 +14,10 @@
   },
   "engines": {
     "node": ">=20.19"
+  },
+  "overrides": {
+    "vitepress": {
+      "vite": "6.4.6"
+    }
   }
 }
